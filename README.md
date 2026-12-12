@@ -1,2 +1,4 @@
-# atv-pratica-casa-inteligente
-Dupla: Thierry Almeida Braga Pereira
+# Atividade Prática: Casa Inteligente
+## Dupla
+- José Renan Morais Cavalcanti
+- Thierry Almeida Braga Pereira
